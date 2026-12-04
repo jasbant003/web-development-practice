@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+}
+
+.parent {
+    background-color: rgb(213, 223, 232);
+    height: 80vw;
+    width: 500px;
+    border-radius: 8px;
+}
+
+.title {
+    padding: 0px;
+}
+
+h2 {
+    margin: 0;
+}
+
+.child2 {
+    padding: 10px;
+}
+
+.first {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 8px;
+}
+
+.first-child1 {
+    background-color: beige;
+    width: 50%;
+    border-radius: 9px;
+}
+
+.first-child2 {
+    background-color: antiquewhite;
+    width: 50%;
+    border-radius: 9px;
+}
+
+.second {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.second-child {
+    background-color: azure;
+    width: 250px;
+    border-radius: 9px;
+}
+
+.child3 {
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 0px;
+}
+
+.Transaction {
+    text-align: left;
+    margin-bottom: 3px;
+    margin-top: 9px;
+}
+
+form {
+    margin-top: 0px;
+}
+
+input {
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+label {
+    display: block;
+    text-align: left;
+}
+
+.add {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
+    margin-top: 5px;
+    padding: 8px;
+    border-radius: 7px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 9px;
+    background-color: antiquewhite;
+}
+
+th {
+    text-align: left;
+}
+
+tr {
+    border: 2px solid black;
+    padding: 20px;
+}
+
+thead {
+    margin-bottom: 90px;
+}
+
+.child4 {
+    padding: 10px;
+}
+
+.History {
+    text-align: left;
+    margin-top: 9px;
+    margin-bottom: 9px;
+}
