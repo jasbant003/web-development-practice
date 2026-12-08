@@ -5,20 +5,41 @@ document.getElementById("Expense").innerHTML = "$" + 0;
 document.getElementById("Income").innerHTML = "$" + salary;
 let Expense = 0;
 let Balance = salary;
+let transactions = [];
+localStorage.setItem("transactions", JSON.stringify(transactions));
+
+function render(arr) {
+    document.querySelector(".data").innerHTML = "";
+    arr.forEach((transaction) => {
+        const tbody = document.querySelector(".data");
+        const tr = document.createElement("tr");
+        tr.setAttribute("id", transaction.id);
+        tr.innerHTML = `<td>${transaction.date}</td>
+        <td>${transaction.des}</td>
+        <td>${transaction.amnt}</td>
+        <td><button id="${transaction.id}" onclick="delete(id)">delete</button></td>`
+
+        tbody.appendChild(tr);
+    })
+}
+
 function add(event) {
     event.preventDefault();
     const data = document.getElementById("description").value;
     const amount = Number(document.getElementById("amount").value);
-    const tbody = document.querySelector(".data");
-    const row = tbody.insertRow(-1);
-    const cell1 = row.insertCell(0);
-    cell1.innerHTML = "hii";
-    const cell2 = row.insertCell(1);
-    cell2.innerHTML = data;
-    const cell3 = row.insertCell(2);
-    cell3.innerHTML = amount;
-    const cell4 = row.insertCell(3);
-    cell4.innerHTML = `<button>delete</button>`
+    const date = document.getElementById("date").value;
+    const transaction = {
+        id: Date.now(),
+        des: data,
+        amnt: amount,
+        date: date
+    }
+
+    transactions.push(transaction);
+    localStorage.setItem("transactions", JSON.stringify(transactions));
+
+    render(transactions);
+
     if (amount < 0) {
         Expense = Expense + (-amount);
         document.getElementById("Expense").innerHTML = "$" + Expense;
@@ -30,3 +51,6 @@ function add(event) {
         document.getElementById("Balance").innerHTML = "$" + Balance;
     }
 }
+
+const arr = JSON.parse(localStorage.getItem("transactions")) || [];
+render(arr);

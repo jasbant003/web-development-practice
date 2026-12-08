@@ -99,12 +99,13 @@ table {
 }
 
 th {
-    background-color: #f5e6d3;
+    background-color: #f5ca92;
     padding: 12px;
+
 }
 
 td {
-    background-color: #f5e6d3;
+    background-color: #786040;
     padding: 12px;
 }
 
@@ -120,6 +121,10 @@ tr td:last-child {
     padding: 10px;
     max-height: 300px;
     overflow-y: auto;
+}
+
+table {
+    padding: 5px;
 }
 
 thead th {

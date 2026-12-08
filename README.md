@@ -8,6 +8,7 @@ A collection of projects built while learning web development.
 - HTML5
 - CSS3
 - JavaScript (Vanilla JS)
+- reactjs
 
 ## Purpose
 
