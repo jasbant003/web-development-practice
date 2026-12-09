@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace
+}
+
+ul {
+  display: flex;
+  justify-content: space-between;
+  width: 500px;
+  border-radius: 9px;
+  padding: 10px;
+  background-color: rgb(187, 244, 244);
+  list-style-type: none;
+}
+
+ul li {
+  border-radius: 9px;
+  padding: 8px;
+  color: black;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul li:hover {
+  background-color: rgb(223, 248, 248);
+}
+
+.parent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
