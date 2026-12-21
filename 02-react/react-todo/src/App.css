@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+.center {
+    max-width: 500px;
+    padding: 10px;
+    border-radius: 9px;
+    gap: 5px;
+    background-color: rgb(218, 200, 238);
+    margin: auto;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+h1 {
+    margin: 0 0 10px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.todo-input {
+    width: 100%;
+    padding: 15px 18px;
+    font-size: 18px;
+    border: 1px solid #d8d7e5;
+    border-radius: 10px;
+    outline: none;
+    background: #fafaff;
+    transition: 0.2s ease;
+}
+
+.todo-button {
+    margin: auto;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 20px;
+    transition: 0.2s ease;
+    font-weight: 600;
+}
+
+.todo-button:hover {
+    background: #968df3;
+}
+
+.todo-input:focus {
+    border-color: #7770d9;
+    box-shadow: 0 0 0 3px rgba(119, 112, 217, 0.13);
+
+}
+
+.todos {
+    display: flex;
+    margin-top: 9px;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px;
+    background: #f5f4fb;
+    border-radius: 14px;
+}
+
+.todo-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    background: white;
+    border: 1px solid #e9e7f2;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(30, 25, 60, 0.03);
+}
+
+.edit-buttons {
+    flex: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+}
+
+.delete-button {
+    flex: 1;
+    border: 1px;
+    padding: 9px;
+    text-align: center;
+    background-color: red;
+    color: black;
+    transition: background-color 0.5s ease;
+    border-radius: 9px;
+}
+
+.edit-button {
+    flex: 1;
+    padding: 9px;
+    border: 1px;
+    text-align: center;
+    background: #e6f5e9;
+    color: #278344;
+    transition: background-color 0.5s ease;
+    border-radius: 9px;
+}
+
+.delete-button:hover {
+    background: #fbd4d4;
+}
+
+.edit-button:hover {
+    background: #d1eed8;
+}
+
+.todo-title {
+    flex: 7;
+    min-width: 0;
+    font-size: 17px;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
