@@ -123,3 +123,43 @@ h1 {
     overflow-wrap: anywhere;
     text-align: left;
 }
+
+.save-button {
+    flex: 1;
+    border: 1px;
+    padding: 9px;
+    text-align: center;
+    background-color: #16a34a;
+    color: #ffffff;
+    transition: background-color 0.7s ease;
+    border-radius: 9px;
+}
+
+.cancel-button {
+    flex: 1;
+    border: 1px;
+    padding: 9px;
+    text-align: center;
+    background-color: #dc2626;
+    color: #ffffff;
+    transition: background-color 0.7s ease;
+    border-radius: 9px;
+}
+
+.save-button:hover {
+    background-color: #15803d;
+}
+
+.cancel-button:hover {
+    background-color: #b91c1c;
+}
+
+.new-input {
+    width: 100%;
+    text-align: left;
+    height: 100%;
+    border: 1px solid black;
+    transition: border 0.7s ease;
+    border-radius: 8px;
+    height: 35px;
+}

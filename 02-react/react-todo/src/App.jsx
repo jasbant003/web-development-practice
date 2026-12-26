@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import './App.css'
-import { Todo } from './todo';
+import { TodoCard } from './todoCard.jsx';
 export default function App() {
   const [data, setData] = useState(JSON.parse(localStorage.getItem("todo")) || []);
   const InputRef = useRef();
@@ -27,7 +27,7 @@ export default function App() {
           <button onClick={addTodo} className='todo-button'>Add Todo</button>
         </div>
         <div className="todos">
-          {data.map(todo => <Todo key={todo.id} id={todo.id} title={todo.title} setData={setData} data={data} />)}
+          {data.map(todo => <TodoCard key={todo.id} id={todo.id} title={todo.title} setData={setData} data={data} />)}
         </div>
       </center>
     </div>
