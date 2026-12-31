@@ -1,0 +1,77 @@
+.summary-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.summary-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.summary-card--balance {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border-color: #0f172a;
+  color: #f8fafc;
+}
+
+.summary-card--income {
+  border-top: 3px solid #059669;
+}
+
+.summary-card--expense {
+  border-top: 3px solid #dc2626;
+}
+
+.summary-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+}
+
+.summary-card--balance .summary-label {
+  color: #cbd5e1;
+}
+
+.summary-amount {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: #0f172a;
+}
+
+.summary-card--balance .summary-amount {
+  color: #ffffff;
+}
+
+.summary-card--income .summary-amount {
+  color: #059669;
+}
+
+.summary-card--expense .summary-amount {
+  color: #dc2626;
+}
+
+.summary-note {
+  font-size: 0.82rem;
+  color: #94a3b8;
+}
+
+.summary-card--balance .summary-note {
+  color: #94a3b8;
+}
+
+@media (max-width: 640px) {
+  .summary-section {
+    grid-template-columns: 1fr;
+  }
+}
