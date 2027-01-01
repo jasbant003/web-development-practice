@@ -10,7 +10,8 @@ function Transactions(props) {
       </div>
 
       <ul className="transactions-list">
-        {data.map(item => <Item id={data.id} key={data.id} description={item.description} amount={item.amount} />)}
+        {data.map(item => <Item id={item.id} key={item.id} description={item.description} amount={item.amount}
+          data={data} setData={props.setData} />)}
       </ul>
     </section>
   )

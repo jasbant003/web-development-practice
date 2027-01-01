@@ -19,8 +19,7 @@ function AddTransaction(props) {
     if (type.current === 1) {
       ttype = "income"
     }
-
-    setData([...data, { description: description, amount: amount, type: ttype, id: id }])
+    setData([...data, { description: description, amount: amount, type: ttype, id: id.current }])
 
   }
 

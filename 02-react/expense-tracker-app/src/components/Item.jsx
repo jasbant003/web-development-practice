@@ -1,5 +1,11 @@
 import '../Styles/item.css'
 export default function Item(props) {
+    const data = props.data;
+    const id = props.id;
+    const setData = props.setData;
+    function deleteData() {
+        setData(data.filter(item => item.id != id));
+    }
     return (
         <li className="transaction-item">
             <div className="transaction-details">
@@ -11,6 +17,7 @@ export default function Item(props) {
                     {props.amount}
                 </span>
                 <button
+                    onClick={deleteData}
                     className="transaction-delete-btn"
                     type="button"
                     aria-label="Delete Monthly Salary"
