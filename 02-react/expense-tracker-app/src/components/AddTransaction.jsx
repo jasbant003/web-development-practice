@@ -51,7 +51,7 @@ function AddTransaction(props) {
 
         <div className="form-group">
           <label className="form-label" htmlFor="amount">
-            Amount
+            Amount(in Rs)
           </label>
           <input
             className="form-input"

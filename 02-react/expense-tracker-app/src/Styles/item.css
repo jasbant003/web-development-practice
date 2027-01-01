@@ -16,6 +16,14 @@
     font-variant-numeric: tabular-nums;
 }
 
+#colour-red {
+    border-left-color: #f04747;
+}
+
+#colour-green {
+    border-left-color: rgb(52, 233, 52);
+}
+
 .transaction-description {
     font-size: 0.95rem;
     font-weight: 500;
